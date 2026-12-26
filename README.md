@@ -13,8 +13,6 @@ Learning exercises in data analysis and classical machine learning with Python. 
 | `5. K-Means Clustering` | Cgpa_iq | Clusters students by CGPA and IQ, using an elbow curve | 4 clusters |
 | `5. K-Means Clustering` | Mall_customers | Segments customers by income and spending score | 5 clusters, silhouette 0.55 |
 
-The Airbnb notebook needs `AB_NYC_2019.csv`. Place it in `1. Airbnb Case Study` before running.
-
 ## Run it
 ```bash
 pip install -r requirements.txt
